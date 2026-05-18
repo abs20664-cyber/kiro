@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mecheria Shopping - Your trusted buying intermediary in Algeria for Temu, AliExpress and more." />
+  <title>Mecheria Shopping — Premium Buying Intermediary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============== LOADER ============== -->
+  <div class="loader" id="loader">
+    <div class="loader-ring">
+      <svg viewBox="0 0 200 200" class="loader-svg">
+        <defs>
+          <linearGradient id="loadGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ff8a9b"/>
+            <stop offset="50%" stop-color="#ffb88c"/>
+            <stop offset="100%" stop-color="#ffd6a5"/>
+          </linearGradient>
+        </defs>
+        <circle cx="100" cy="100" r="80" fill="none" stroke="url(#loadGrad)" stroke-width="3" stroke-dasharray="502" class="loader-circle"/>
+      </svg>
+      <div class="loader-logo">
+        <span class="loader-m">M</span>
+        <span class="loader-text">Mecheria<br><em>Shopping</em></span>
+      </div>
+    </div>
+    <div class="loader-progress"><span id="loadPct">0</span>%</div>
+  </div>
+
+  <!-- ============== CUSTOM CURSOR ============== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ============== NAV ============== -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="brand" data-cursor="hover">
+        <div class="brand-orb">
+          <svg viewBox="0 0 40 40">
+            <circle cx="20" cy="20" r="18" fill="url(#brandGrad)"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ff8a9b"/>
+                <stop offset="100%" stop-color="#ffb88c"/>
+              </linearGradient>
+            </defs>
+            <text x="20" y="26" text-anchor="middle" font-family="Playfair Display" font-weight="700" font-size="18" fill="#fff">M</text>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Mecheria</span>
+          <span class="brand-sub">Shopping</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about" data-cursor="hover">About</a></li>
+        <li><a href="#how" data-cursor="hover">How it works</a></li>
+        <li><a href="#services" data-cursor="hover">Services</a></li>
+        <li><a href="#gallery" data-cursor="hover">Hauls</a></li>
+        <li><a href="#contact" data-cursor="hover">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" data-cursor="hover">
+          <span>EN</span> / <span>ع</span>
+        </button>
+        <a href="#contact" class="cta-btn" data-cursor="hover">
+          <span>Order Now</span>
+          <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============== HERO ============== -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+
+    <div class="hero-bg-glow"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge" data-reveal>
+        <span class="badge-dot"></span>
+        <span>Trusted by 36.4K+ shoppers</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line" data-reveal><em>Your gateway</em></span>
+        <span class="line" data-reveal>to <span class="grad-text">global shopping</span></span>
+        <span class="line ar" dir="rtl" data-reveal>وسيط شراء مشرية</span>
+      </h1>
+
+      <p class="hero-sub" data-reveal>
+        We bring Temu, AliExpress &amp; more straight to your door in Algeria.
+        Curated. Verified. Delivered in 20–30 days.
+      </p>
+
+      <div class="hero-actions" data-reveal>
+        <a href="#contact" class="btn-primary" data-cursor="hover">
+          <span class="btn-bg"></span>
+          <span class="btn-label">Place an order</span>
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#how" class="btn-ghost" data-cursor="hover">
+          <span class="play-icon">
+            <svg viewBox="0 0 24 24" width="14" height="14"><polygon points="5,3 19,12 5,21" fill="currentColor"/></svg>
+          </span>
+          See how it works
+        </a>
+      </div>
+
+      <div class="hero-stats" data-reveal>
+        <div class="hstat">
+          <strong>36.4K</strong>
+          <span>Followers</span>
+        </div>
+        <span class="divider"></span>
+        <div class="hstat">
+          <strong>540+</strong>
+          <span>Orders posted</span>
+        </div>
+        <span class="divider"></span>
+        <div class="hstat">
+          <strong>4.9★</strong>
+          <span>Customer rating</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-cue">
+      <span>Scroll</span>
+      <span class="cue-line"></span>
+    </div>
+
+    <div class="hero-tags">
+      <div class="tag-pill float-1">📦 Temu</div>
+      <div class="tag-pill float-2">🛍 AliExpress</div>
+      <div class="tag-pill float-3">✈️ 20-30 days</div>
+      <div class="tag-pill float-4">📍 Mecheria, DZ</div>
+    </div>
+  </section>
+
+  <!-- ============== MARQUEE ============== -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>✦ Premium Buying Service</span>
+      <span>✦ Temu</span>
+      <span>✦ AliExpress</span>
+      <span>✦ Verified Sellers</span>
+      <span>✦ 36.4K Trust</span>
+      <span>✦ Door-to-Door</span>
+      <span>✦ Mecheria — Algeria</span>
+      <span>✦ Premium Buying Service</span>
+      <span>✦ Temu</span>
+      <span>✦ AliExpress</span>
+      <span>✦ Verified Sellers</span>
+      <span>✦ 36.4K Trust</span>
+      <span>✦ Door-to-Door</span>
+      <span>✦ Mecheria — Algeria</span>
+    </div>
+  </div>
+
+  <!-- ============== ABOUT ============== -->
+  <section class="about" id="about">
+    <div class="container split">
+      <div class="about-visual" data-reveal>
+        <div class="about-card-3d">
+          <div class="card-face card-front">
+            <div class="card-glow"></div>
+            <div class="avatar-orb">
+              <div class="orb-ring"></div>
+              <div class="orb-ring orb-ring-2"></div>
+              <div class="orb-core">
+                <span>M</span>
+              </div>
+            </div>
+            <h3>Mecheria Shopping</h3>
+            <p>Digital creator · Buying agent</p>
+            <div class="card-meta">
+              <div><strong>540</strong><span>posts</span></div>
+              <div><strong>36.4K</strong><span>followers</span></div>
+              <div><strong>4.9</strong><span>rating</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="float-emoji f1">🛍</div>
+        <div class="float-emoji f2">📦</div>
+        <div class="float-emoji f3">✨</div>
+        <div class="float-emoji f4">💝</div>
+      </div>
+
+      <div class="about-text">
+        <span class="eyebrow" data-reveal>About us</span>
+        <h2 data-reveal>
+          Hand-picked products,<br/>
+          <span class="grad-text">delivered with care.</span>
+        </h2>
+        <p data-reveal>
+          Mecheria Shopping is your personal buying assistant in Algeria. We connect you to the world's biggest marketplaces — <strong>Temu</strong> and <strong>AliExpress</strong> — and handle every step from order to your doorstep.
+        </p>
+        <p class="ar-quote" dir="rtl" data-reveal>
+          نحن وسيطك المفضّل للشراء عبر الإنترنت من تيمو وعلي إكسبرس، التوصيل في 20 إلى 30 يومًا.
+        </p>
+
+        <ul class="check-list">
+          <li data-reveal><span class="check">✓</span> Trusted by 36,400+ followers</li>
+          <li data-reveal><span class="check">✓</span> 540+ successful orders shared</li>
+          <li data-reveal><span class="check">✓</span> Direct order via DM, fast confirmation</li>
+          <li data-reveal><span class="check">✓</span> Based in Mecheria, Algeria 🇩🇿</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== HOW IT WORKS ============== -->
+  <section class="how" id="how">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-reveal>The process</span>
+        <h2 data-reveal>How it works <span class="grad-text">in 4 steps</span></h2>
+        <p data-reveal>From your wishlist to your hands — simple, transparent, fast.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step" data-reveal data-tilt>
+          <div class="step-num">01</div>
+          <div class="step-icon">💬</div>
+          <h3>Send your link</h3>
+          <p>DM us the product link from Temu or AliExpress — anything you love.</p>
+          <div class="step-line"></div>
+        </div>
+        <div class="step" data-reveal data-tilt>
+          <div class="step-num">02</div>
+          <div class="step-icon">💳</div>
+          <h3>Confirm &amp; pay</h3>
+          <p>We quote a final price (product + shipping + service). You confirm and pay.</p>
+          <div class="step-line"></div>
+        </div>
+        <div class="step" data-reveal data-tilt>
+          <div class="step-num">03</div>
+          <div class="step-icon">📦</div>
+          <h3>We order &amp; track</h3>
+          <p>We place the order, track every move, and update you along the way.</p>
+          <div class="step-line"></div>
+        </div>
+        <div class="step" data-reveal data-tilt>
+          <div class="step-num">04</div>
+          <div class="step-icon">🏠</div>
+          <h3>Delivered to you</h3>
+          <p>Your package arrives in 20–30 days, ready to unbox &amp; enjoy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== SERVICES ============== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-reveal>What we offer</span>
+        <h2 data-reveal>Services <span class="grad-text">tailored for you</span></h2>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card" data-reveal data-tilt>
+          <div class="svc-shine"></div>
+          <div class="svc-icon temu">T</div>
+          <h3>Temu Buying</h3>
+          <p>Trending finds, beauty, gadgets, fashion — handled end to end with verified sellers.</p>
+          <a class="svc-arrow" href="#contact" data-cursor="hover">Order →</a>
+        </article>
+
+        <article class="service-card featured" data-reveal data-tilt>
+          <div class="svc-shine"></div>
+          <span class="svc-tag">Most popular</span>
+          <div class="svc-icon ali">A</div>
+          <h3>AliExpress Hauls</h3>
+          <p>Wholesale-friendly, group orders, custom requests. We negotiate, you save.</p>
+          <a class="svc-arrow" href="#contact" data-cursor="hover">Order →</a>
+        </article>
+
+        <article class="service-card" data-reveal data-tilt>
+          <div class="svc-shine"></div>
+          <div class="svc-icon custom">★</div>
+          <h3>Custom Requests</h3>
+          <p>Can't find it? Send us a photo. We'll source it from anywhere, just for you.</p>
+          <a class="svc-arrow" href="#contact" data-cursor="hover">Ask us →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== STATS PARALLAX ============== -->
+  <section class="stats">
+    <div class="stats-bg"></div>
+    <div class="container stats-grid">
+      <div class="stat-block" data-reveal>
+        <strong class="count" data-target="36400">0</strong>
+        <span>Loyal followers</span>
+      </div>
+      <div class="stat-block" data-reveal>
+        <strong class="count" data-target="540">0</strong>
+        <span>Orders shared</span>
+      </div>
+      <div class="stat-block" data-reveal>
+        <strong class="count" data-target="98">0</strong><em>%</em>
+        <span>Satisfaction rate</span>
+      </div>
+      <div class="stat-block" data-reveal>
+        <strong class="count" data-target="25">0</strong>
+        <span>Avg. delivery (days)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== GALLERY / HAULS ============== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-reveal>Recent hauls</span>
+        <h2 data-reveal>Loved by <span class="grad-text">our community</span></h2>
+        <p data-reveal>A peek at what's been ordered &amp; unboxed lately.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="g-card g1" data-reveal data-tilt>
+          <div class="g-overlay">
+            <span class="g-cat">Inspos 8</span>
+            <h4>Cozy fall picks</h4>
+          </div>
+        </div>
+        <div class="g-card g2" data-reveal data-tilt>
+          <div class="g-overlay">
+            <span class="g-cat">تصويرنا</span>
+            <h4>Custom photoshoot</h4>
+          </div>
+        </div>
+        <div class="g-card g3" data-reveal data-tilt>
+          <div class="g-overlay">
+            <span class="g-cat">Inspos 7</span>
+            <h4>Outfits of the week</h4>
+          </div>
+        </div>
+        <div class="g-card g4" data-reveal data-tilt>
+          <div class="g-overlay">
+            <span class="g-cat">H.K items</span>
+            <h4>Home &amp; kitchen</h4>
+          </div>
+        </div>
+        <div class="g-card g5" data-reveal data-tilt>
+          <div class="g-overlay">
+            <span class="g-cat">✨ توضيح</span>
+            <h4>FAQ &amp; tips</h4>
+          </div>
+        </div>
+        <div class="g-card g6" data-reveal data-tilt>
+          <div class="g-overlay">
+            <span class="g-cat">Our hauls</span>
+            <h4>Best of 2026</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== TESTIMONIALS ============== -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-reveal>Kind words</span>
+        <h2 data-reveal>What customers <span class="grad-text">are saying</span></h2>
+      </div>
+
+      <div class="testi-track">
+        <div class="testi-card" data-reveal>
+          <div class="stars">★★★★★</div>
+          <p>"Honestly the smoothest experience. My Temu order arrived in 22 days exactly as promised. ❤️"</p>
+          <div class="testi-user"><div class="avatar a1"></div><div><strong>Yasmine B.</strong><span>Oran</span></div></div>
+        </div>
+        <div class="testi-card" data-reveal>
+          <div class="stars">★★★★★</div>
+          <p>"كنت خايفة من الطلب أونلاين، لكن مشرية شوبينغ خلتني نثق. كل شي وصل سالم."</p>
+          <div class="testi-user"><div class="avatar a2"></div><div><strong>Amina K.</strong><span>Algiers</span></div></div>
+        </div>
+        <div class="testi-card" data-reveal>
+          <div class="stars">★★★★★</div>
+          <p>"Got a custom AliExpress haul for my whole family. Saved time, money, and stress!"</p>
+          <div class="testi-user"><div class="avatar a3"></div><div><strong>Sara M.</strong><span>Tlemcen</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== CONTACT / CTA ============== -->
+  <section class="contact" id="contact">
+    <div class="contact-glow"></div>
+    <div class="container contact-inner">
+      <div class="contact-text">
+        <span class="eyebrow" data-reveal>Ready to shop?</span>
+        <h2 data-reveal>Let's bring your <span class="grad-text">wishlist home.</span></h2>
+        <p data-reveal>Send us a DM with your product link or photo. We'll quote you a final price within hours.</p>
+        <div class="contact-channels" data-reveal>
+          <a href="https://www.instagram.com/mecheriabuying/" target="_blank" rel="noopener" class="channel ig" data-cursor="hover">
+            <span class="ch-icon">📷</span>
+            <div><strong>Instagram</strong><span>@mecheriabuying</span></div>
+          </a>
+          <a href="https://www.tiktok.com/@mecheriabuying" target="_blank" rel="noopener" class="channel tk" data-cursor="hover">
+            <span class="ch-icon">🎵</span>
+            <div><strong>TikTok</strong><span>@mecheriabuying</span></div>
+          </a>
+          <a href="#" class="channel wa" data-cursor="hover">
+            <span class="ch-icon">💬</span>
+            <div><strong>WhatsApp</strong><span>Direct order</span></div>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" data-reveal onsubmit="event.preventDefault(); this.querySelector('button').textContent='Sent ✓';">
+        <h3>Quick order</h3>
+        <label>
+          <span>Your name</span>
+          <input type="text" placeholder="e.g. Lina" required />
+        </label>
+        <label>
+          <span>Phone / Instagram</span>
+          <input type="text" placeholder="@username or +213…" required />
+        </label>
+        <label>
+          <span>Product link</span>
+          <input type="url" placeholder="https://temu.com/…" required />
+        </label>
+        <label>
+          <span>Notes (size, color…)</span>
+          <textarea rows="3" placeholder="Anything we should know?"></textarea>
+        </label>
+        <button type="submit" class="btn-primary" data-cursor="hover">
+          <span class="btn-bg"></span>
+          <span class="btn-label">Send my order</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="foot-brand">
+        <div class="brand-orb sm">
+          <svg viewBox="0 0 40 40">
+            <circle cx="20" cy="20" r="18" fill="url(#brandGrad2)"/>
+            <defs>
+              <linearGradient id="brandGrad2" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ff8a9b"/>
+                <stop offset="100%" stop-color="#ffb88c"/>
+              </linearGradient>
+            </defs>
+            <text x="20" y="26" text-anchor="middle" font-family="Playfair Display" font-weight="700" font-size="18" fill="#fff">M</text>
+          </svg>
+        </div>
+        <div>
+          <strong>Mecheria Shopping</strong>
+          <span>Buying intermediary · Algeria 🇩🇿</span>
+        </div>
+      </div>
+      <div class="foot-links">
+        <a href="#about" data-cursor="hover">About</a>
+        <a href="#how" data-cursor="hover">Process</a>
+        <a href="#services" data-cursor="hover">Services</a>
+        <a href="#contact" data-cursor="hover">Contact</a>
+      </div>
+      <p class="foot-copy">© 2026 Mecheria Shopping. Crafted with ❤ in Mecheria.</p>
+    </div>
+  </footer>
+
+  <!-- ============== SCRIPTS ============== -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+    }
+  }
+  </script>
+  <script type="module" src="hero3d.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
